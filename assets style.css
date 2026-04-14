@@ -1,0 +1,22 @@
+:root {
+  --bg: #0b1020;
+  --bg-soft: #121938;
+  --text: #e7eaf6;
+  --accent: #81e6d9;
+  --card: #161e4d;
+}
+:root.light {
+  --bg: #f7f9fc;
+  --bg-soft: #ffffff;
+  --text: #0b1020;
+  --accent: #0d9488;
+  --card: #ffffff;
+}
+body { font-family: Arial, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+header, section, footer { padding: 2rem; max-width: 1000px; margin: auto; }
+nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; }
+nav a { color: var(--accent); text-decoration: none; font-weight: bold; }
+h1,h2,h3 { margin-top: 0; }
+.btn { background: var(--accent); padding: .6rem 1rem; border-radius: 10px; color: #001; text-decoration: none; }
+.card { background: var(--card); padding: 1rem; border-radius: 12px; margin: .5rem 0; }
+footer { text-align: center; color: var(--accent); }
